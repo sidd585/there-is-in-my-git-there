@@ -3,7 +3,7 @@
   "name": "There is in my git there",
   "createdAt": "2026-12-11T23:12:23.974Z",
   "filename": "1a2c4c5a-21de-483b-837a-1b2f1e697e70.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "72a7bc04-3d30-412b-9a3c-916258235e51",
@@ -15,6 +15,42 @@
       "parent_message_id": null,
       "created_at": "2026-12-11T23:15:52.418Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "af9afd47-f362-46c2-b99e-50673ddbaa3f",
+      "role": "agent",
+      "content": "This project currently has an empty workspace and isn't connected to a GitHub repository yet, so I don't see a `next mobile` or `second sathi` folder here.\n\nIf you're trying to work on an existing repository from your GitHub account, connect or open that repository in the app first (you can tap the **GitHub icon at the top of the chat** to connect a repository).\n\nOnce it's connected—or if you'd like to start fresh here instead—let me know what you'd like to do with that folder!",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "72a7bc04-3d30-412b-9a3c-916258235e51",
+      "created_at": "2026-12-11T23:16:15.900Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "bc977073-71e3-4384-b51e-6c3899eee13e",
+      "role": "user",
+      "content": "Have uou found",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-11T23:16:15.905Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "ba79ba3b-42d3-4734-9ba4-b164243628aa",
+      "role": "agent",
+      "content": "No, it isn't here yet. This workspace is still empty and isn't connected to a GitHub repository, so I can't see any folders or files from your GitHub account.\n\nTo let me access your repository:\n- Tap the **GitHub mark at the top of the chat** to connect a repository, or open your existing GitHub repository as a project in the app.\n\nOnce your repo is connected here, let me know and I'll check the `next mobile` / `second sathi` folder right away.",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "bc977073-71e3-4384-b51e-6c3899eee13e",
+      "created_at": "2026-12-11T23:16:28.147Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
